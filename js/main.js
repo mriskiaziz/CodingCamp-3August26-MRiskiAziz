@@ -479,17 +479,21 @@
 
   /**
    * Clears all inline validation errors from the transaction form.
-   * Empties the text of every `.field-error` span and removes the
-   * `is-invalid` class from every element that has it.
+   * Empties the text of every `.field-error` span inside `#transaction-form`
+   * and removes the `is-invalid` class from every element that has it inside
+   * the form, so that the budget error span outside the form is not affected.
    *
    * @returns {void}
    */
   function clearFieldErrors() {
-    document.querySelectorAll('.field-error').forEach((span) => {
+    const form = document.querySelector('#transaction-form');
+    const scope = form || document;
+
+    scope.querySelectorAll('.field-error').forEach((span) => {
       span.textContent = '';
     });
 
-    document.querySelectorAll('.is-invalid').forEach((el) => {
+    scope.querySelectorAll('.is-invalid').forEach((el) => {
       el.classList.remove('is-invalid');
     });
   }
@@ -544,6 +548,18 @@
     }
     document.documentElement.classList.remove('light-theme', 'dark-theme');
     document.documentElement.classList.add(state.theme === 'dark' ? 'dark-theme' : 'light-theme');
+
+    // Sync toggle button label/text to the resolved theme (covers stored dark + OS dark fallback)
+    const toggleBtn = document.querySelector('#theme-toggle');
+    if (toggleBtn) {
+      if (state.theme === 'dark') {
+        toggleBtn.setAttribute('aria-label', 'Switch to light theme');
+        toggleBtn.textContent = '☀ Light Mode';
+      } else {
+        toggleBtn.setAttribute('aria-label', 'Switch to dark theme');
+        toggleBtn.textContent = '🌙 Dark Mode';
+      }
+    }
 
     // --- Initialise chart ---
     ChartManager.init('spending-chart');
@@ -662,9 +678,31 @@
     renderAll(state.transactions);
   }
 
-  /** @type {(e: Event) => void} Stub — replaced by task 6.2 */
+  /**
+   * Handles the theme toggle button click.
+   * Switches between 'light' and 'dark' themes, updates the <html> class,
+   * persists the preference, and refreshes the button's label and text.
+   *
+   * @returns {void}
+   */
   function handleThemeToggle() {
-    // TODO (task 6.2): toggle state.theme, swap class on <html>, saveTheme, update aria-label
+    state.theme = state.theme === 'dark' ? 'light' : 'dark';
+
+    document.documentElement.classList.remove('light-theme', 'dark-theme');
+    document.documentElement.classList.add(state.theme === 'dark' ? 'dark-theme' : 'light-theme');
+
+    StorageManager.saveTheme(state.theme);
+
+    const toggleBtn = document.querySelector('#theme-toggle');
+    if (toggleBtn) {
+      if (state.theme === 'dark') {
+        toggleBtn.setAttribute('aria-label', 'Switch to light theme');
+        toggleBtn.textContent = '☀ Light Mode';
+      } else {
+        toggleBtn.setAttribute('aria-label', 'Switch to dark theme');
+        toggleBtn.textContent = '🌙 Dark Mode';
+      }
+    }
   }
 
   /**
@@ -679,9 +717,36 @@
     renderList(state.transactions);
   }
 
-  /** @type {(e: Event) => void} Stub — replaced by task 8.2 */
+  /**
+   * Handles the Set Budget button click.
+   * Validates the budget input value, persists it on success, and triggers a
+   * re-render of the Total_Display so the budget-exceeded warning updates.
+   *
+   * @returns {void}
+   */
   function handleSetBudget() {
-    // TODO (task 8.2): validate budget input, set state.budgetLimit, saveBudget, renderTotal
+    clearFieldErrors();
+
+    const budgetValue = document.querySelector('#budget-input').value;
+    const result = Validator.validateBudget(budgetValue);
+
+    if (!result.valid) {
+      // #budget-input id doesn't match the #budget-error span via showFieldError's convention,
+      // so target both elements directly.
+      const errorSpan = document.querySelector('#budget-error');
+      if (errorSpan) {
+        errorSpan.textContent = result.error;
+      }
+      const inputEl = document.querySelector('#budget-input');
+      if (inputEl) {
+        inputEl.classList.add('is-invalid');
+      }
+      return;
+    }
+
+    state.budgetLimit = parseFloat(budgetValue);
+    StorageManager.saveBudget(state.budgetLimit);
+    renderTotal(state.transactions);
   }
 
   // ============================================================

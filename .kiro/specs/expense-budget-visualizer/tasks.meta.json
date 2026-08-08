@@ -215,6 +215,11 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786162392019
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162576851
       }
     ],
     "5.1 Implement `ChartManager.init` and `ChartManager.update`": [
@@ -244,6 +249,11 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786162392460
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162577847
       }
     ],
     "6.1 Implement `StorageManager.loadTheme` / `saveTheme` and apply theme on init": [
@@ -256,6 +266,11 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786162393680
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162578835
       }
     ],
     "6.2 Implement the theme toggle click handler": [
@@ -263,6 +278,16 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786160870327
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162597596
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162739982
       }
     ],
     "7.1 Implement sort logic inside `renderList` and the sort-select handler": [
@@ -275,6 +300,11 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786162394881
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162579815
       }
     ],
     "8.1 Implement `Validator.validateBudget` and `StorageManager.loadBudget` / `saveBudget`": [
@@ -287,6 +317,11 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786162395373
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162580626
       }
     ],
     "8.2 Implement the budget input handler and warning styling in `renderTotal`": [
@@ -294,6 +329,16 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786160873148
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162598440
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162741655
       }
     ],
     "9. Manually test all features in the browser": [
@@ -301,6 +346,16 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786160873947
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162757596
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162976289
       }
     ],
     "1. Scaffold project structure and HTML skeleton": [
@@ -315,6 +370,41 @@
         "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
         "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
         "timestamp": 1786161992519
+      }
+    ],
+    "4. Implement JavaScript — state, render functions, and form": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162581713
+      }
+    ],
+    "5. Implement JavaScript — chart": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162582316
+      }
+    ],
+    "7. Optional: Sort Transactions": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162582853
+      }
+    ],
+    "6. Optional: Dark / Light Mode Toggle": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162743444
+      }
+    ],
+    "8. Optional: Budget Limit Warning": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162744672
       }
     ]
   }

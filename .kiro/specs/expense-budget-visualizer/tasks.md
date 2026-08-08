@@ -83,7 +83,7 @@ budget limit warning) are included as a final phase.
     - Add JSDoc comments to both functions
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 4.7, 7.3, 7.5_
 
-- [ ] 4. Implement JavaScript — state, render functions, and form
+- [x] 4. Implement JavaScript — state, render functions, and form
   - [x] 4.1 Define module-scoped `state` object and `init()` bootstrap
     - Declare `const state = { transactions: [], sortOrder: 'default', budgetLimit: null, theme: 'light' }`
       inside the IIFE
@@ -108,7 +108,7 @@ budget limit warning) are included as a final phase.
     - `renderAll(transactions)`: calls `renderList`, `renderTotal`, and `renderChart` in sequence
     - _Requirements: 1.8, 1.9, 1.11_
 
-  - [-] 4.4 Implement the form submit and delete event handlers
+  - [x] 4.4 Implement the form submit and delete event handlers
     - In `init()`, attach a `submit` listener to `#transaction-form`: call `clearFieldErrors()`,
       run all validators, call `showFieldError` for each failing field and return early on failure
     - On all-pass: build a `Transaction` object with `id` via `crypto.randomUUID()` (fallback:
@@ -118,7 +118,7 @@ budget limit warning) are included as a final phase.
       `event.target.dataset.deleteId` exists, filter it out of `state.transactions`, save, and re-render
     - _Requirements: 1.4–1.11, 2.1, 2.5, 3.3, 3.5, 3.8, 4.4, 4.5_
 
-- [ ] 5. Implement JavaScript — chart
+- [x] 5. Implement JavaScript — chart
   - [x] 5.1 Implement `ChartManager.init` and `ChartManager.update`
     - `init(canvasId)`: guard with `if (typeof Chart === 'undefined')` and early return on failure;
       create a `new Chart(ctx, { type: 'pie', ... })` instance and store the reference in a closure variable
@@ -129,28 +129,28 @@ budget limit warning) are included as a final phase.
     - Define `CATEGORY_COLORS = { Food: '#4caf50', Transport: '#2196f3', Fun: '#ff9800', 'No Data': '#bdbdbd' }`
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7_
 
-  - [-] 5.2 Wire `renderChart` and initialise the chart in `init()`
+  - [x] 5.2 Wire `renderChart` and initialise the chart in `init()`
     - Write `renderChart(transactions)` that delegates to `ChartManager.update(transactions)`
     - In `init()`, call `ChartManager.init('spending-chart')` before `renderAll`
     - _Requirements: 5.1, 5.4, 5.5, 5.7_
 
-- [ ] 6. Optional: Dark / Light Mode Toggle
-  - [-] 6.1 Implement `StorageManager.loadTheme` / `saveTheme` and apply theme on init
+- [x] 6. Optional: Dark / Light Mode Toggle
+  - [x] 6.1 Implement `StorageManager.loadTheme` / `saveTheme` and apply theme on init
     - Write `loadTheme()` (reads `localStorage["theme"]`) and `saveTheme(theme)` (writes the key)
     - In `init()`, before rendering: read stored theme; fall back to
       `window.matchMedia('(prefers-color-scheme: dark)').matches`; apply `html.dark-theme` or
       `html.light-theme` class; set `state.theme`
     - _Requirements: 8.4, 8.5, 8.6_
 
-  - [~] 6.2 Implement the theme toggle click handler
+  - [x] 6.2 Implement the theme toggle click handler
     - In `init()`, attach a `click` listener to `#theme-toggle`
     - Handler: toggle between `'light'` and `'dark'`; replace the theme class on
       `document.documentElement`; update `state.theme`; call `StorageManager.saveTheme`; update
       `aria-label` on the toggle button
     - _Requirements: 8.1, 8.2, 8.3_
 
-- [ ] 7. Optional: Sort Transactions
-  - [-] 7.1 Implement sort logic inside `renderList` and the sort-select handler
+- [x] 7. Optional: Sort Transactions
+  - [x] 7.1 Implement sort logic inside `renderList` and the sort-select handler
     - Ensure `renderList` sorts via a shallow copy (never mutates `state.transactions` or
       `localStorage`) using the strategy: `amount-asc`, `amount-desc`, `category-az` (with
       `createdAt` tie-break), `default` (insertion order by `createdAt`)
@@ -158,8 +158,8 @@ budget limit warning) are included as a final phase.
       and calls `renderList(state.transactions)`
     - _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6_
 
-- [ ] 8. Optional: Budget Limit Warning
-  - [-] 8.1 Implement `Validator.validateBudget` and `StorageManager.loadBudget` / `saveBudget`
+- [x] 8. Optional: Budget Limit Warning
+  - [x] 8.1 Implement `Validator.validateBudget` and `StorageManager.loadBudget` / `saveBudget`
     - `validateBudget(value)`: same numeric range logic as `validateAmount` (0.01–999,999,999.99);
       returns `{ valid: boolean, error: string | null }`; add JSDoc
     - `loadBudget()`: reads `localStorage["budgetLimit"]`, parses to float, runs `validateBudget`;
@@ -169,7 +169,7 @@ budget limit warning) are included as a final phase.
       `state.budgetLimit`
     - _Requirements: 10.1, 10.2, 10.6, 10.7_
 
-  - [~] 8.2 Implement the budget input handler and warning styling in `renderTotal`
+  - [x] 8.2 Implement the budget input handler and warning styling in `renderTotal`
     - In `init()`, attach a `click` listener to `#set-budget-btn`; handler: run `validateBudget`
       on `#budget-input` value; on failure call `showFieldError('budget', msg)` and return; on success
       set `state.budgetLimit`, call `StorageManager.saveBudget`, call `renderTotal(state.transactions)`
@@ -178,7 +178,7 @@ budget limit warning) are included as a final phase.
     - Add `.budget-exceeded` styling in `css/style.css` (distinct warning colour)
     - _Requirements: 10.2, 10.3, 10.4, 10.5_
 
-- [~] 9. Manually test all features in the browser
+- [x] 9. Manually test all features in the browser
   - Open `index.html` directly in a modern browser (Chrome, Firefox, Edge, or Safari)
   - Verify all MVP features: add a transaction, see total update and chart update, delete a
     transaction, refresh the page and confirm data persists, test invalid form inputs show errors
