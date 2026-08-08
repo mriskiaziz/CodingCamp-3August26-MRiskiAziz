@@ -1,0 +1,321 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create `index.html` with semantic structure": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160859160
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160891690
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160960855
+      }
+    ],
+    "1.2 Build the Transaction Form inside `#form-section`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160860830
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160969963
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161133910
+      }
+    ],
+    "1.3 Build the summary and list UI elements": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160861189
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160972007
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161143435
+      }
+    ],
+    "2.1 Define CSS custom properties and global reset": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160861448
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161151850
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161579753
+      }
+    ],
+    "2.2 Implement mobile-first layout and responsive breakpoint": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160861794
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161597813
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161762616
+      }
+    ],
+    "2.3 Style all components": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160863088
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161771638
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161991589
+      }
+    ],
+    "3.1 Wrap all code in an IIFE and implement `Formatter.formatRupiah`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160863763
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161158915
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161580648
+      }
+    ],
+    "3.2 Implement `Validator` — `validateName`, `validateAmount`, `validateCategory`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160864071
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161160321
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161581919
+      }
+    ],
+    "3.3 Implement `StorageManager` — `load` and `save`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160864450
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161161395
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161582569
+      }
+    ],
+    "4.1 Define module-scoped `state` object and `init()` bootstrap": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160865284
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161773184
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161993393
+      }
+    ],
+    "4.2 Implement `renderTotal` and `renderList`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160865690
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162000629
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162251874
+      }
+    ],
+    "4.3 Implement `showFieldError`, `clearFieldErrors`, and `renderAll`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160866166
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162002032
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162253024
+      }
+    ],
+    "4.4 Implement the form submit and delete event handlers": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160867030
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162392019
+      }
+    ],
+    "5.1 Implement `ChartManager.init` and `ChartManager.update`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160867614
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162003208
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162382123
+      }
+    ],
+    "5.2 Wire `renderChart` and initialise the chart in `init()`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160868752
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162392460
+      }
+    ],
+    "6.1 Implement `StorageManager.loadTheme` / `saveTheme` and apply theme on init": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160869564
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162393680
+      }
+    ],
+    "6.2 Implement the theme toggle click handler": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160870327
+      }
+    ],
+    "7.1 Implement sort logic inside `renderList` and the sort-select handler": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160871135
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162394881
+      }
+    ],
+    "8.1 Implement `Validator.validateBudget` and `StorageManager.loadBudget` / `saveBudget`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160872364
+      },
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786162395373
+      }
+    ],
+    "8.2 Implement the budget input handler and warning styling in `renderTotal`": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160873148
+      }
+    ],
+    "9. Manually test all features in the browser": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786160873947
+      }
+    ],
+    "1. Scaffold project structure and HTML skeleton": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161144658
+      }
+    ],
+    "2. Write CSS styles": [
+      {
+        "executionId": "6586589d-9b76-47fa-805c-412101f9cd15",
+        "chatSessionId": "sess_ffba3c5f-1484-417c-96fe-90c2636912fe",
+        "timestamp": 1786161992519
+      }
+    ]
+  }
+}
