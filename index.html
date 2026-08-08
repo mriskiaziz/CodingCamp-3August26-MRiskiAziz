@@ -9,7 +9,10 @@
   </head>
   <body>
     <header>
-      <h1>Expense &amp; Budget Visualizer</h1>
+      <div class="header-brand">
+        <span class="header-icon" aria-hidden="true">💸</span>
+        <h1>Expense &amp; Budget Visualizer</h1>
+      </div>
       <button
         id="theme-toggle"
         type="button"
@@ -20,80 +23,25 @@
     </header>
 
     <main>
-      <section id="form-section" aria-labelledby="form-heading">
-        <h2 id="form-heading">Add Transaction</h2>
-        <form id="transaction-form" novalidate>
-          <div class="form-group">
-            <label for="item-name">Item Name</label>
-            <input
-              type="text"
-              id="item-name"
-              name="item-name"
-              autocomplete="off"
-              placeholder="e.g. Lunch"
-            />
-            <span
-              class="field-error"
-              id="item-name-error"
-              role="alert"
-              aria-live="polite"
-            ></span>
-          </div>
-
-          <div class="form-group">
-            <label for="amount">Amount (Rp)</label>
+      <!-- 1. Total Spending Summary -->
+      <section id="summary-section" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Total Spending</h2>
+        <p id="total-display">Rp 0</p>
+        <div class="budget-controls">
+          <label for="budget-input">Monthly Budget</label>
+          <div class="budget-input-row">
             <input
               type="number"
-              id="amount"
-              name="amount"
+              id="budget-input"
+              name="budget-input"
+              placeholder="e.g. 500000"
               min="0.01"
               max="999999999.99"
               step="0.01"
-              placeholder="e.g. 50000"
+              aria-describedby="budget-error"
             />
-            <span
-              class="field-error"
-              id="amount-error"
-              role="alert"
-              aria-live="polite"
-            ></span>
+            <button type="button" id="set-budget-btn">Set Budget</button>
           </div>
-
-          <div class="form-group">
-            <label for="category">Category</label>
-            <select id="category" name="category">
-              <option value="Food" selected>Food</option>
-              <option value="Transport">Transport</option>
-              <option value="Fun">Fun</option>
-            </select>
-            <span
-              class="field-error"
-              id="category-error"
-              role="alert"
-              aria-live="polite"
-            ></span>
-          </div>
-
-          <button type="submit">Add Transaction</button>
-        </form>
-      </section>
-
-      <section id="summary-section" aria-labelledby="summary-heading">
-        <h2 id="summary-heading">Summary</h2>
-        <p id="total-display">Rp 0</p>
-        <div class="budget-controls">
-          <label for="budget-input">Budget Limit</label>
-          <input
-            type="number"
-            id="budget-input"
-            name="budget-input"
-            placeholder="e.g. 500000"
-            min="0.01"
-            max="999999999.99"
-            step="0.01"
-            aria-describedby="budget-error"
-          />
-          <button type="button" id="set-budget-btn">Set Budget</button>
           <span
             id="budget-error"
             class="field-error"
@@ -103,21 +51,86 @@
         </div>
       </section>
 
+      <!-- 2. Add Transaction Form -->
+      <section id="form-section" aria-labelledby="form-heading">
+        <h2 id="form-heading">Add Transaction</h2>
+        <form id="transaction-form" novalidate>
+          <div class="form-fields">
+            <div class="form-group">
+              <label for="item-name">Item Name</label>
+              <input
+                type="text"
+                id="item-name"
+                name="item-name"
+                autocomplete="off"
+                placeholder="e.g. Lunch, Taxi, Coffee"
+              />
+              <span
+                class="field-error"
+                id="item-name-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <label for="amount">Amount (Rp)</label>
+              <input
+                type="number"
+                id="amount"
+                name="amount"
+                min="0.01"
+                max="999999999.99"
+                step="0.01"
+                placeholder="e.g. 50000"
+              />
+              <span
+                class="field-error"
+                id="amount-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <label for="category">Category</label>
+              <select id="category" name="category">
+                <option value="Food" selected>🍜 Food</option>
+                <option value="Transport">🚌 Transport</option>
+                <option value="Fun">🎉 Fun</option>
+              </select>
+              <span
+                class="field-error"
+                id="category-error"
+                role="alert"
+                aria-live="polite"
+              ></span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary">Add Transaction</button>
+        </form>
+      </section>
+
+      <!-- 3. Spending Chart -->
       <section id="chart-section" aria-labelledby="chart-heading">
         <h2 id="chart-heading">Spending by Category</h2>
         <canvas id="spending-chart" aria-label="Pie chart showing spending by category" role="img"></canvas>
       </section>
 
+      <!-- 4. Transaction History -->
       <section id="list-section" aria-labelledby="list-heading">
-        <h2 id="list-heading">Transactions</h2>
-        <div class="sort-controls">
-          <label for="sort-select">Sort by</label>
-          <select id="sort-select" name="sort-select">
-            <option value="default">Default (insertion order)</option>
-            <option value="amount-asc">Amount (Low to High)</option>
-            <option value="amount-desc">Amount (High to Low)</option>
-            <option value="category-az">Category A–Z</option>
-          </select>
+        <div class="list-header">
+          <h2 id="list-heading">Transaction History</h2>
+          <div class="sort-controls">
+            <label for="sort-select">Sort</label>
+            <select id="sort-select" name="sort-select">
+              <option value="default">Newest First</option>
+              <option value="amount-asc">Amount ↑</option>
+              <option value="amount-desc">Amount ↓</option>
+              <option value="category-az">Category A–Z</option>
+            </select>
+          </div>
         </div>
         <ul id="transaction-list" aria-label="Transaction list" aria-live="polite"></ul>
       </section>
